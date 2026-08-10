@@ -1,0 +1,25 @@
+{
+  "domain": "Electronics & Consumer Products",
+  "agents": [
+    {
+      "id": "E-01",
+      "name": "Hardware BOM & Component Obsolescence Agent",
+      "category": "Product Development"
+    },
+    {
+      "id": "E-02",
+      "name": "SMT Yield & AOI Inspection Agent",
+      "category": "Manufacturing & MES"
+    },
+    {
+      "id": "E-03",
+      "name": "Global Compliance & Environmental Regulation Agent",
+      "category": "Quality & Compliance"
+    },
+    {
+      "id": "E-04",
+      "name": "RMA Warranty & Field Failure Diagnostics Agent",
+      "category": "Aftersales & Warranty"
+    }
+  ]
+}
